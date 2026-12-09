@@ -1,0 +1,160 @@
+{
+  "metadata": {
+    "ultimo_aggiornamento": "2026-12-09T06:42:32+00:00",
+    "ultimo_controllo": "2026-12-09T06:42:32+00:00",
+    "fonte": "esempio",
+    "zona": "Valderice / Trapani (91019 / 91100)",
+    "supermercati_aggiornati": [],
+    "totale_offerte": 14,
+    "errori": [
+      "MD: nessuna offerta trovata (selettori/URL da tarare)",
+      "Decò: nessuna offerta trovata (selettori/URL da tarare)",
+      "Eurospin: nessuna offerta trovata (selettori/URL da tarare)",
+      "Lidl: nessuna offerta trovata (selettori/URL da tarare)",
+      "Conad: nessuna offerta trovata (selettori/URL da tarare)",
+      "Paghi Poco: nessuna offerta trovata (selettori/URL da tarare)"
+    ]
+  },
+  "offerte": [
+    {
+      "id": "6cb903d6075e",
+      "supermercato": "Conad",
+      "prodotto": "Passata di pomodoro 700 g",
+      "marca": "Mutti",
+      "prezzo": 1.29,
+      "prezzo_unita": "€ 1,84/kg",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "4e863d80954f",
+      "supermercato": "Conad",
+      "prodotto": "Caffè macinato 250 g",
+      "marca": "Illy",
+      "prezzo": 4.49,
+      "prezzo_unita": "€ 17,96/kg",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "ff0aec2e1731",
+      "supermercato": "Decò",
+      "prodotto": "Pasta di semola 500 g",
+      "marca": "De Cecco",
+      "prezzo": 0.99,
+      "prezzo_unita": "€ 1,98/kg",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "b9a137d23cdb",
+      "supermercato": "Decò",
+      "prodotto": "Olio extravergine di oliva 1 L",
+      "marca": "Monini",
+      "prezzo": 6.49,
+      "prezzo_unita": "€ 6,49/l",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "563b9f26953d",
+      "supermercato": "Eurospin",
+      "prodotto": "Tonno al naturale 3x80 g",
+      "marca": "Campomar",
+      "prezzo": 2.99,
+      "prezzo_unita": "€ 12,46/kg",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "0bbb89355813",
+      "supermercato": "Eurospin",
+      "prodotto": "Olio extravergine di oliva 1 L",
+      "marca": "Oliveto",
+      "prezzo": 5.79,
+      "prezzo_unita": "€ 5,79/l",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "1009150539e9",
+      "supermercato": "Lidl",
+      "prodotto": "Caffè in capsule 10 pz",
+      "marca": "Bellarom",
+      "prezzo": 1.99,
+      "prezzo_unita": null,
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "d76839768f75",
+      "supermercato": "Lidl",
+      "prodotto": "Olio extravergine di oliva 1 L",
+      "marca": "Primadonna",
+      "prezzo": 6.29,
+      "prezzo_unita": "€ 6,29/l",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "bf9833c1266b",
+      "supermercato": "MD",
+      "prodotto": "Caffè macinato 250 g",
+      "marca": "Lavazza",
+      "prezzo": 2.49,
+      "prezzo_unita": "€ 9,96/kg",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "611bc32d497a",
+      "supermercato": "MD",
+      "prodotto": "Tonno all'olio d'oliva 3x80 g",
+      "marca": "Rio Mare",
+      "prezzo": 3.99,
+      "prezzo_unita": "€ 16,63/kg",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "f85b8a9da3c5",
+      "supermercato": "MD",
+      "prodotto": "Olio extravergine di oliva 1 L",
+      "marca": "Bono",
+      "prezzo": 5.99,
+      "prezzo_unita": "€ 5,99/l",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "cac4aa2750d5",
+      "supermercato": "Paghi Poco",
+      "prodotto": "Latte UHT intero 1 L",
+      "marca": null,
+      "prezzo": 1.09,
+      "prezzo_unita": "€ 1,09/l",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "6808ed4fb484",
+      "supermercato": "Paghi Poco",
+      "prodotto": "Tonno all'olio d'oliva 3x80 g",
+      "marca": "Nostromo",
+      "prezzo": 3.49,
+      "prezzo_unita": "€ 14,54/kg",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    },
+    {
+      "id": "37ec0142f7f3",
+      "supermercato": "Paghi Poco",
+      "prodotto": "Olio extravergine di oliva 1 L",
+      "marca": "Dante",
+      "prezzo": 6.99,
+      "prezzo_unita": "€ 6,99/l",
+      "scadenza": "2026-12-16",
+      "immagine_url": null
+    }
+  ]
+}
