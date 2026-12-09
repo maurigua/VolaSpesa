@@ -2,7 +2,7 @@ name: Aggiorna offerte volantini
 
 on:
   schedule:
-    - cron: "30 6 * * *"   # ogni mattina alle 06:30 UTC
+    - cron: "30 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -46,5 +46,6 @@ jobs:
             echo "Nessuna modifica da pubblicare."
           else
             git commit -m "Aggiornamento automatico offerte $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase -X theirs origin main
             git push
           fi
